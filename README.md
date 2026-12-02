@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/verzeni408-del/neon-voidstrike/rank.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/verzeni408-del/neon-voidstrike/reward.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
+
 # NEON VOIDSTRIKE
 
 A neon vertical scrolling shoot-'em-up for the make.fun
